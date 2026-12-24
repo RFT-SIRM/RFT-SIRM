@@ -1,5 +1,3 @@
-<!-- RFT-SIRM public profile -->
-
 <blockquote>
   <p><em>yat astvat-ərəto fraxštāite haca apat kasaoyāt ašto mazdå ahurahe vīspa.taurvayå puthrō vīspəm.hujyāitīm yō vīspəm ahūm astvantəm frāšəm kərənāon ahūm.</em><br/>
   — Avesta, Zamyād Yašt (19:89)</p>
@@ -36,18 +34,3 @@
 <a href="https://github.com/RFT-SIRM/Evgeny-Theorem/tree/main/formalization"><img src="https://raw.githubusercontent.com/RFT-SIRM/UltraCore-RFT/main/docs/badges/13-lean-formalization.svg" width="148" height="30" alt="Lean 4 formalization"/></a>
 <a href="https://github.com/RFT-SIRM/UltraCore-RFT/blob/main/docs/results.md"><img src="https://raw.githubusercontent.com/RFT-SIRM/UltraCore-RFT/main/docs/badges/14-evidence-ci.svg" width="148" height="30" alt="Results, CI, and evidence"/></a>
 </p>
-
----
-
-## Author passport
-
-| Field | Public record |
-|---|---|
-| **Name** | **Evgeniy Zaprudnov** |
-| **Research programme** | **RFT-SIRM** — independent scientific research initiative |
-| **Role** | Originator and Principal Researcher |
-| **ORCID** | [0009-0007-8052-390X](https://orcid.org/0009-0007-8052-390X) |
-| **GitHub** | [@RFT-SIRM](https://github.com/RFT-SIRM) |
-| **Verified research contact** | [evgeniyzaprudnov@gmail.com](mailto:evgeniyzaprudnov@gmail.com) |
-| **Research focus** | Spectral graph theory, recursive graph operators, Sierpiński graphs, SU(2) connections, spectral trace moments, spectral decimation, graph Laplacians, mathematical physics, Lean 4, formal verification, cosmological models, effective action, and exact arithmetic |
-
