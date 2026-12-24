@@ -6,7 +6,7 @@
 <p align="center"><em>It doesn't matter who I am. What matters is what my plan is.</em></p>
 
 <p align="center">
-  <img src="assets/Космический храм фрактальной энергии.png" width="100%" alt="Fractal energy temple in a cosmic landscape"/>
+  <img src="https://raw.githubusercontent.com/RFT-SIRM/RFT-SIRM/main/assets/rft-sirm-profile-hero.jpg" width="100%" alt="Golden Sierpiński geometry in a cosmic field"/>
 </p>
 
 <p align="center">
